@@ -1,8 +1,7 @@
 Figure 3. Assessment of Miocene dust radiative effects in fSST_Pi.Dust*. 
-From the fSST experiments with preindustrial geography and fixed preindustrial SST and sea ice (fSST_Pi.Dust*), 
-the comparison between runs with prescribed Miocene dust (fSST_Pi.DustMio) and prescribed preindustrial dust (fSST_Pi.DustPi) is displayed. 
-(a) displays the anomalous downward net TOA radiation, which is decomposed into the (c) clear-sky component and (e) cloud component. 
-The clear-sky component is further decomposed to (b) shortwave and (d) longwave. GM in the top-right of each panel represents 
-the global mean ± one-standard-deviation of anomalous annual-mean variability over the last 25 simulation years. (Table 1). 
-(f) shows the surface albedo from fSST_Pi.DustPi. 
-The red lines denote the negative anomalies (fSST_Pi.DustMio minus fSST_Pi.DustPi) which are less than -2%. 
+From the fSST experiments with preindustrial geography, ice sheets, vegetation, and fixed preindustrial SST and sea ice, 
+we present anomalies calculated as fSST_Pi.DustMio minus fSST_Pi.DustPi, comparing runs with prescribed Miocene and preindustrial dust. 
+(a) displays the anomalous downward net TOA radiation, decomposed into (c) clear-sky and (e) cloud components. 
+The clear-sky component is further decomposed to (b) shortwave and (d) longwave components. 
+GM at the top-right of each panel represents the global mean ± one-standard-deviation of anomalous annual mean over the last 25 simulation years (Table 1). 
+(f) shows the surface albedo from fSST_Pi.DustPi and negative anomalies (red lines) which are less than -2%.
