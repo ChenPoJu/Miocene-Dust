@@ -9,7 +9,9 @@ This repository serves as supplementary material for the study: **"[Evaluating t
 
 ## Data Availability
 Peer-Review: For the purpose of peer-review, the associated datasets and full output are accessible via the private Zenodo link:
-[https://zenodo.org/records/20016959?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImFiMGVhZDBjLWM4ODQtNDRmNS04ZDFjLTRlM2U3Mzc5OGI2NSIsImRhdGEiOnt9LCJyYW5kb20iOiJlNWNjMzdlYWQ5OGJiMmRmYjQ5ZTE5MmE2NjEzZTVlYyJ9.fo9vHM_nA5BosfHY2lEC1KlZwGLAKlgeVrg_pce2OqFtnlEK6PAPAdwyuLZp_9G8xeeR2SXjD_ItqcOJI89jkw]
+https://zenodo.org/records/20016959?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjU3ZGE2N2I5LWNjYjItNGJhOS1iNTI3LTgwNGQ3MmVlNzA1ZCIsImRhdGEiOnt9LCJyYW5kb20iOiJiNWRiMzUyNmQyZjU5Nzk0ZWVmMmM5YTAwM2E5YjA5ZSJ9.Udt9AQdWH32vgUP2EQwp1mAecrMcDj1ZlBT1pk1o3WBg5pSqvyXG4pKKyz69f9H1oUiIQ9Bthb5u1hP7lXli-w
+
+Chen, P. J. (2026). Data for "Evaluating the radiative effects of dust aerosols in Middle Miocene climate simulations" [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.20016959
 
 Public Release: All data and code will be made publicly available with a permanent DOI upon manuscript acceptance.
 
