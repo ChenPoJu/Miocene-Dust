@@ -12,7 +12,7 @@ The associated datasets and full output are accessible via the Zenodo link:
 https://zenodo.org/records/20016959?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjU3ZGE2N2I5LWNjYjItNGJhOS1iNTI3LTgwNGQ3MmVlNzA1ZCIsImRhdGEiOnt9LCJyYW5kb20iOiJiNWRiMzUyNmQyZjU5Nzk0ZWVmMmM5YTAwM2E5YjA5ZSJ9.Udt9AQdWH32vgUP2EQwp1mAecrMcDj1ZlBT1pk1o3WBg5pSqvyXG4pKKyz69f9H1oUiIQ9Bthb5u1hP7lXli-w
 
 ## Public Release: 
-Chen, P. J. (2026). ChenPoJu/paper-Miocene_DustERF: Code for Miocene Dust ERF project (Version v1.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25580253
+Chen, P. J. (2026). ChenPoJu/paper-Miocene_DustERF: Code for Miocene Dust ERF project [Software]. Zenodo. https://doi.org/10.5281/zenodo.25580253
 
 Chen, P. J., Burls, N. J., & Acosta, R. P. (2026). Data for "Evaluating the radiative effects of dust aerosols in Middle Miocene climate simulations" [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.20016958
 
