@@ -8,12 +8,13 @@ This repository serves as supplementary material for the study: **"[Evaluating t
 * `/Figxx/`: Jupyter Notebooks for data analysis and visualization.
 
 ## Data Availability
-Peer-Review: For the purpose of peer-review, the associated datasets and full output are accessible via the private Zenodo link:
+Peer-Review: For the purpose of peer-review, the associated datasets and full output are accessible via the Zenodo link:
 https://zenodo.org/records/20016959?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjU3ZGE2N2I5LWNjYjItNGJhOS1iNTI3LTgwNGQ3MmVlNzA1ZCIsImRhdGEiOnt9LCJyYW5kb20iOiJiNWRiMzUyNmQyZjU5Nzk0ZWVmMmM5YTAwM2E5YjA5ZSJ9.Udt9AQdWH32vgUP2EQwp1mAecrMcDj1ZlBT1pk1o3WBg5pSqvyXG4pKKyz69f9H1oUiIQ9Bthb5u1hP7lXli-w
 
-Chen, P. J. (2026). Data for "Evaluating the radiative effects of dust aerosols in Middle Miocene climate simulations" [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.20016959
+Public Release: 
 
-Public Release: All data and code will be made publicly available with a permanent DOI upon manuscript acceptance.
+Chen, P. J. (2026). Data for "Evaluating the radiative effects of dust aerosols in Middle Miocene climate simulations" [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.20016959
+All data and code will be made publicly available with a permanent DOI upon manuscript acceptance.
 
 ## Licence
 This project is licensed under the MIT License. See the LICENSE file for details.
